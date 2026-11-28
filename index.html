@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bek Sound — музыкальные инструменты и профессиональная звуковая аппаратура.">
+  <title>Bek Sound — музыкальный магазин</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-mark">B</span> Bek <span>Sound</span></a>
+    <nav class="nav"><a href="#catalog">Каталог</a><a href="#about">О магазине</a><a href="#contacts">Контакты</a></nav>
+    <a class="cart-link" href="#cart">Корзина <span id="cart-count">0</span></a>
+    <button class="menu-btn" id="menu-btn" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> МУЗЫКА НАЧИНАЕТСЯ ЗДЕСЬ</div>
+        <h1>Звук, который<br><em>вдохновляет.</em></h1>
+        <p>Музыкальные инструменты и звуковое оборудование для сцены, студии и дома.</p>
+        <a class="primary-btn" href="#catalog">Смотреть каталог <span>↗</span></a>
+        <div class="hero-note"><strong>Bek Sound</strong><small>Твоя музыка. Твой звук.</small></div>
+      </div>
+      <div class="hero-art">
+        <div class="circle circle-one"></div><div class="circle circle-two"></div>
+        <div class="sound-card"><div class="speaker"><div class="speaker-top"></div><div class="speaker-mid"></div><div class="speaker-bottom"></div></div><span>PRO AUDIO / 001</span></div>
+        <div class="floating-tag">ПРОФЕССИОНАЛЬНЫЙ ЗВУК</div>
+        <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><b>01</b><span>Музыкальные инструменты</span></div>
+      <div><b>02</b><span>Звуковое оборудование</span></div>
+      <div><b>03</b><span>Помощь с выбором</span></div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading"><div><div class="eyebrow">ВЫБИРАЙ СВОЁ</div><h2>Каталог <em>товаров</em></h2></div><p>Всё необходимое для качественного звучания — в одном месте.</p></div>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="all">Все товары</button>
+          <button class="filter" data-category="speakers">Колонки</button>
+          <button class="filter" data-category="mixers">Микшеры</button>
+          <button class="filter" data-category="microphones">Микрофоны</button>
+          <button class="filter" data-category="amps">Усилители</button>
+          <button class="filter" data-category="instruments">Инструменты</button>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Поиск товара...">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="promo section" id="about">
+      <div class="promo-symbol">♫</div><div><div class="eyebrow">О МАГАЗИНЕ</div><h2>Техника для тех,<br><em>кто живёт музыкой.</em></h2><p>bek Sound — магазин музыкальных инструментов и звуковой аппаратуры. Поможем подобрать оборудование для выступлений, репетиций, мероприятий и домашней студии.</p></div>
+    </section>
+
+    <section class="cart-section section" id="cart">
+      <div class="section-heading"><div><div class="eyebrow">ВАШ ВЫБОР</div><h2>Корзина</h2></div><p>Добавьте товары и отправьте список заказа продавцу.</p></div>
+      <div class="cart-box"><div id="cart-items" class="cart-items"><p class="empty">Корзина пока пуста.</p></div><div class="cart-bottom"><strong>Итого: <span id="cart-total">0 ₸</span></strong><button class="primary-btn" id="order-btn">Оформить заказ ↗</button></div></div>
+    </section>
+
+    <section class="contact section" id="contacts">
+      <div><div class="eyebrow">МЫ НА СВЯЗИ</div><h2>Давайте создадим<br><em>мощный звук.</em></h2><p>Свяжитесь с нами, чтобы узнать наличие, цены и условия доставки.</p></div>
+      <div class="contact-card"><span>Bek Sound</span><h3>Есть вопросы?</h3><p>Напишите или позвоните нам.</p><a href="tel:+77000000000" id="phone-link">+7 (706) 609-96-91</a><small>Замените номер на свой в файле script.js и index.html</small></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">B</span> bek <span>Sound</span></a><p>© 2026 Bek Sound. Все права защищены.</p><a href="#top">Наверх ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
